@@ -40,7 +40,7 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 #   Railway Variables mein BOT_TOKEN ho to wahi use hoga.
 #   GitHub repo PRIVATE rakhna. Token kisi ko mat bhejna.
 # ======================================================================
-BOT_TOKEN = os.environ.get("BOT_TOKEN","8967526924:AAF8i0_aW-FK3GfF4WJp45rGtxOHzBWQw18").strip() or "8967526924:AAF8i0_aW-FK3GfF4WJp45rGtxOHzBWQw18"
+BOT_TOKEN = os.environ.get("BOT_TOKEN","8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8").strip() or "8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8"
 
 # --- SETTINGS (baaki settings) ---
 # Group ke ID. Test group jodna ho to comma lagakar uska ID likho,
@@ -56,7 +56,7 @@ ADMIN_IDS = [8307423896, 7054168366, 8671513822, 5797432326, 5928049700, 5803014
 ADMIN_GROUP_IDS = [ -1005850012630 ]
 
 # Database file. Railway Volume lagaya ho to DB_PATH=/data/bot.db rakho.
-DB_PATH = os.environ.get("8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8", "8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8")
+DB_PATH = os.environ.get("", "")
 
 # Spam: itne second mein ek hi message itni baar bheja to warning
 SPAM_COUNT = 5
