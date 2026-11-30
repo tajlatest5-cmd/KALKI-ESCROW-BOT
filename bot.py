@@ -45,7 +45,7 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN","8967526924:AAF8i0_aW-FK3GfF4WJp45rGtxOHz
 # --- SETTINGS (baaki settings) ---
 # Group ke ID. Test group jodna ho to comma lagakar uska ID likho,
 # jaise [-1004383728292, -100123456789]. ID /chatid se milta hai.
-GROUP_IDS = [-1002069639389,]
+GROUP_IDS = [-1002069639389 ]
 
 # Sirf in IDs wale log /add aur /close chala sakte hain.
 ADMIN_IDS = [8307423896, 7054168366, 8671513822, 5797432326, 5928049700, 5803014746, 8359951414, 7161559973, 8161057089, 7396561160,]
@@ -53,10 +53,10 @@ ADMIN_IDS = [8307423896, 7054168366, 8671513822, 5797432326, 5928049700, 5803014
 # Admin panel (/admin) kis group mein chalega.
 # Admin group ki ID /chatid se milti hai, jaise [-1001234567890].
 # Khali [] rakhoge to /admin kisi bhi chat mein chalega (sirf ADMIN_IDS ke liye).
-ADMIN_GROUP_IDS = [-1004199368031]
+ADMIN_GROUP_IDS = [ -1005850012630 ]
 
 # Database file. Railway Volume lagaya ho to DB_PATH=/data/bot.db rakho.
-DB_PATH = os.environ.get("DB_PATH", "bot.db")
+DB_PATH = os.environ.get("8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8", "8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8")
 
 # Spam: itne second mein ek hi message itni baar bheja to warning
 SPAM_COUNT = 5
