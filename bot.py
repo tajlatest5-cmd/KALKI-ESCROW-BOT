@@ -40,7 +40,7 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 #   Railway Variables mein BOT_TOKEN ho to wahi use hoga.
 #   GitHub repo PRIVATE rakhna. Token kisi ko mat bhejna.
 # ======================================================================
-BOT_TOKEN = os.environ.get("BOT_TOKEN","8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8").strip() or "8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8"
+BOT_TOKEN = os.environ.get("BOT_TOKEN","9118700169:AAEJkRoyMcP6oBENABF3JCoFUilfBrs0dGk").strip() or "9118700169:AAEJkRoyMcP6oBENABF3JCoFUilfBrs0dGk"
 
 # --- SETTINGS (baaki settings) ---
 # Group ke ID. Test group jodna ho to comma lagakar uska ID likho,
