@@ -48,7 +48,8 @@ BOT_TOKEN = (os.environ.get("BOT_TOKEN") or os.environ.get("8967526924:AAHfnBERL
 GROUP_IDS = [-1002069639389,]
 
 # Sirf in IDs wale log /add aur /close chala sakte hain.
-ADMIN_IDS = [8307423896, 7054168366, 8671513822, 5797432326, 5928049700, 5803014746, 8359951414, 7161559973, 8161057089, 7396561160,]
+ADMIN_IDS = [8629257712, 8307423896, 8048256854, 8765218563, 5797432326, 7161559973, 8359951414, 5928049700, 8719843620, 8733383842, 
+7054168366,]
 
 # Admin panel (/admin) kis group mein chalega.
 # Admin group ki ID /chatid se milti hai, jaise [-1001234567890].
@@ -59,11 +60,11 @@ ADMIN_GROUP_IDS = [-1004199368031]
 DB_PATH = os.environ.get("DB_PATH", "bot.db")
 
 # Spam: itne second mein ek hi message itni baar bheja to warning
-SPAM_COUNT = 5
+SPAM_COUNT = 4
 SPAM_SECONDS = 60
 
 # Flood: itne second mein itne message (kuch bhi) bheje to warning
-FLOOD_COUNT = 6
+FLOOD_COUNT = 4
 FLOOD_SECONDS = 10
 
 # Gaali: itni warning ke baad itne second ke liye mute
