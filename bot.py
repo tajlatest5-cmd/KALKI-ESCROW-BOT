@@ -40,12 +40,12 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 #   Railway Variables mein BOT_TOKEN ho to wahi use hoga.
 #   GitHub repo PRIVATE rakhna. Token kisi ko mat bhejna.
 # ======================================================================
-BOT_TOKEN = (os.environ.get("BOT_TOKEN") or os.environ.get("TELEGRAM_BOT_TOKEN") or "YAHAN_APNA_TOKEN_DAALO").strip()
+BOT_TOKEN = (os.environ.get("BOT_TOKEN") or os.environ.get("8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8") or "8967526924:AAHfnBERLEZ6coR5oZYUvJE7Aw6G8gRyHW8").strip()
 
 # --- SETTINGS (baaki settings) ---
 # Group ke ID. Test group jodna ho to comma lagakar uska ID likho,
 # jaise [-1004383728292, -100123456789]. ID /chatid se milta hai.
-GROUP_IDS = [-1002069639389,]
+GROUP_IDS = [-1002069639389]
 
 # Sirf in IDs wale log /add aur /close chala sakte hain.
 ADMIN_IDS = [8307423896, 7054168366, 8671513822, 5797432326, 5928049700, 5803014746, 8359951414, 7161559973, 8161057089, 7396561160,]
